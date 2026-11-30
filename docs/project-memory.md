@@ -1,5 +1,8 @@
 # COMPLY Website project memory
 
+## 2026-11-30 homepage clarity proposal
+Implemented the user's approved mockup direction on a branch based on the verified v0.1.2 Production lineage. The hero uses a shorter promise and supporting copy, a three-step clarity card, and a concise benefit strip. The contact, how-it-works, and Workbench screenshot paths remain available. Files: src/app/page.tsx, release/release-contract.json, package version files, and this memory. Local lint, typecheck, build, route responses, source preservation script, and desktop visual review passed; local home and contact response probes were 79ms and 76ms against a 3000ms threshold. npm test contains zero cases. npm audit reported 29 dependency vulnerabilities (13 moderate, 14 high, 2 critical), not addressed in this visual change. Preview verification is pending; Production promotion requires the user's later approval of the verified candidate.
+
 ## Goal and scope
 Public marketing site for COMPLY security compliance services and practitioner Workbenches.
 
