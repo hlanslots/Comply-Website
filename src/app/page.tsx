@@ -1,9 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, ClipboardCheck, Layers3, ShieldCheck } from "lucide-react";
 
 import { FadeIn } from "@/components/marketing/motion";
-import { heroHeadlineClass, Section } from "@/components/marketing/section";
+import { Section } from "@/components/marketing/section";
 import {
   FrameworkGraph,
   GovernanceModel,
@@ -23,77 +22,59 @@ import { cn } from "@/lib/utils";
 export default function Home() {
   return (
     <>
-      <section className="relative overflow-hidden border-b border-border/70">
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(120deg,oklch(0.11_0.03_245),oklch(0.21_0.035_245)_45%,transparent_80%),radial-gradient(circle_at_82%_22%,oklch(0.66_0.16_178_/_0.26),transparent_33%)]" />
-        <div className="site-shell grid min-h-0 items-center gap-10 py-12 sm:py-14 lg:grid-cols-[1fr_18rem] lg:items-center lg:py-16 lg:pt-40 lg:pb-8">
+      <section className="overflow-hidden border-b border-white/10 bg-[#03111d] text-white [background-image:radial-gradient(circle_at_85%_10%,rgba(0,130,112,0.2),transparent_40%)]">
+        <div className="site-shell grid items-center gap-12 py-16 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20 lg:py-28">
           <FadeIn>
-            <h1 className={cn(heroHeadlineClass, "text-white")}>
-              <span className="block">
-                Expert-led security compliance for organizations across industries and stages of maturity –
-              </span>
-              <span className="block">
-                helping you navigate customer, audit, or regulatory requirements.
-              </span>
-            </h1>
-            <p className="mt-5 max-w-3xl text-lg leading-7 text-white/72">
-              <span className="block">
-                COMPLY helps lean teams assess risk, unify controls, organize evidence, and prepare
-                for ISO 27001, ISO 42001, SOC 2, PCI DSS, NIST, DORA, GDPR, and related requirements.
-                Our practitioners use purpose-built Workbenches to structure the engagement. Depending on
-                your needs, you may receive representative screenshots, selected views, reports, exports,
-                or controlled access, alongside clear findings and a prioritized roadmap.
-              </span>
-              <span className="mt-10 block text-sm font-semibold leading-6 text-white/90 sm:mt-12 sm:text-base lg:mt-16 lg:whitespace-nowrap lg:text-[clamp(0.7rem,1.18vw,1rem)]">
-                <span className="text-primary">C</span>onsolidate requirements.{" "}
-                <span className="text-primary">O</span>ptimize controls.{" "}
-                <span className="text-primary">M</span>anage risk.{" "}
-                <span className="text-primary">P</span>rove compliance.{" "}
-                <span className="text-primary">L</span>ead with confidence.{" "}
-                <span className="text-primary">Y</span>ield lasting results.
-              </span>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#00d3b2] sm:text-sm">
+              Security compliance, made clear
             </p>
-          </FadeIn>
-
-          <FadeIn delay={0.12}>
-            <div className="flex flex-col items-center justify-center lg:items-end lg:justify-end lg:pr-4">
-              <Link href="/" aria-label="C.O.M.P.L.Y. home">
-                <Image
-                  src="/comply-logo.png"
-                  alt="COMPLY logo"
-                  width={1024}
-                  height={1024}
-                  priority
-                  className="h-auto w-full max-w-[7.84rem] object-contain drop-shadow-2xl sm:max-w-[9.408rem] lg:h-[11.2rem] lg:w-[11.2rem] lg:max-w-none"
-                />
+            <h1 className="mt-5 max-w-3xl text-balance text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+              Make compliance a source of confidence.
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75 sm:text-xl">
+              Expert guidance and practical tools to help you understand risk, focus your effort,
+              and move forward with clarity.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
+              <Link href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-md bg-[#00c8a5] px-6 py-3 font-semibold text-[#03111d] transition hover:bg-[#38dec1]">
+                Start a conversation <ArrowRight className="ml-3 h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/how-it-works" className="border-b border-[#00c8a5] pb-1 font-medium text-white transition hover:text-[#5ce5ce]">
+                Explore how we work
               </Link>
             </div>
           </FadeIn>
+          <FadeIn delay={0.12}>
+            <div className="rounded-2xl border border-white/15 bg-white/[0.035] p-7 sm:p-9">
+              <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Your path to clarity</h2>
+              <ol className="mt-5 divide-y divide-white/15">
+                {["Understand your position", "Prioritize what matters", "Build lasting confidence"].map((step, index) => (
+                  <li key={step} className="flex items-center gap-5 py-5 text-base font-medium sm:text-lg">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#00d3b2] text-[#00d3b2]" aria-hidden="true">{index + 1}</span>
+                    {step}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </FadeIn>
+        </div>
+        <div className="site-shell">
+          <ul className="grid gap-6 border-t border-white/20 py-8 sm:grid-cols-3 sm:gap-4">
+            {[
+              { icon: ShieldCheck, label: "Risk & readiness" },
+              { icon: Layers3, label: "Controls & evidence" },
+              { icon: ClipboardCheck, label: "Audit & assurance" },
+            ].map(({ icon: Icon, label }) => (
+              <li key={label} className="flex items-center gap-4 text-base font-medium sm:justify-center">
+                <Icon className="h-7 w-7 shrink-0 text-[#00d3b2]" aria-hidden="true" />{label}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
-
-      <div className="site-shell flex flex-col items-stretch gap-3 py-5 sm:py-6 lg:flex-row lg:items-center">
-        <Link
-          href="/contact"
-          className={cn(
-            buttonVariants({ size: "lg" }),
-            "h-auto min-h-9 w-full justify-center rounded-md px-4 py-2 text-center whitespace-normal lg:w-auto",
-          )}
-        >
-          Book a Compliance Clarity Conversation <ArrowRight className="ml-2 h-4 w-4" />
-        </Link>
-        <Link
-          href="/platform#workbenches"
-          className={cn(
-            buttonVariants({ variant: "outline", size: "lg" }),
-            "h-auto min-h-9 w-full justify-center rounded-md border-white/25 bg-white/8 px-4 py-2 text-center whitespace-normal text-white hover:bg-white/15 hover:text-white lg:w-auto",
-          )}
-        >
-          See representative COMPLY Workbench screenshots <ArrowRight className="ml-2 h-4 w-4" />
-        </Link>
-      </div>
+      <div className="site-shell pt-6"><Link href="/platform#workbenches" className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">See representative COMPLY Workbench screenshots <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></div>
 
       <Section
-        eyebrow="Who COMPLY helps"
         title="Practical compliance support for small and mid-size companies at every stage of maturity."
         description="Whether you are building a program, strengthening an established one, or responding to a new requirement, COMPLY provides credible progress without requiring a large in-house compliance function."
       >
