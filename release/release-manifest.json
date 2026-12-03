@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "releaseId": "1ee3d147-3c7d-4798-a706-040250cd5af1",
+  "releaseId": "96692de4-d507-4e12-ae27-f3434c473beb",
   "stage": "blocked",
   "repository": "hlanslots/Comply-Website",
   "branch": "codex/homepage-clarity-20261130",
   "riskLane": "standard",
   "promotionMode": "rebuild-production",
   "application": {
-    "sha": "2e121d05c3eb51c78ab67fac804b4a97cec72aa1",
-    "version": "0.1.3",
+    "sha": "6c2f74bd9b430577cc020cd3f591284adfbda3a8",
+    "version": "0.1.4",
     "changeType": "application",
     "tagPrefix": "v"
   },
@@ -18,11 +18,11 @@
   },
   "handoff": null,
   "preview": {
-    "url": "https://comply-website-ffsa9kw87-hans-lanslots-projects.vercel.app",
-    "deploymentId": "dpl_5eJyaGUAqRQVPpvncAbpj7g7EtKQ",
+    "url": "https://comply-website-j34r8s9vi-hans-lanslots-projects.vercel.app",
+    "deploymentId": "dpl_7pLPqrGeGsJq9NRHa6nqrw7QuEYu",
     "status": "READY",
-    "sourceSha": "2e121d05c3eb51c78ab67fac804b4a97cec72aa1",
-    "version": "0.1.3",
+    "sourceSha": "6c2f74bd9b430577cc020cd3f591284adfbda3a8",
+    "version": "0.1.4",
     "checks": {
       "authenticatedFlow": "pending",
       "browser": "passed",
@@ -59,5 +59,5 @@
   "performance": {
     "required": true
   },
-  "blocker": "Preview is available for review; contract performance scripts and full configuration and public-flow acceptance evidence remain to be completed before requesting Production approval."
+  "blocker": "Preview is available for review; the contract performance scripts against the protected deployment, full configuration parity and public-flow acceptance remain to be completed before requesting Production approval."
 }
