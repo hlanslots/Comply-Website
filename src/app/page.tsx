@@ -75,7 +75,6 @@ export default function Home() {
       <div className="site-shell pt-6"><Link href="/platform#workbenches" className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">See representative COMPLY Workbench screenshots <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></div>
 
       <Section
-        eyebrow="Who COMPLY helps"
         title="Practical compliance support for small and mid-size companies at every stage of maturity."
         description="Whether you are building a program, strengthening an established one, or responding to a new requirement, COMPLY provides credible progress without requiring a large in-house compliance function."
       >
